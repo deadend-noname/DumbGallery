@@ -21,9 +21,11 @@ You can view all images and videos, *including those in subdirectories.*  To ena
 Swipe left/right to view the previous/next item.
 
 If an image (not a video) is showing, the following features are available:
+
 - Pinch in/out to zoom
 - Rotate 90 degrees
 - Adjust brightness
+
 Tap the screen to show the "Rotate" and "Brightness" buttons.
 
 ## Select images
