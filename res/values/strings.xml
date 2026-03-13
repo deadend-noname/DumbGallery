@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">DumbGallery</string>
+    <string name="appbar_done">Done</string>
+    <string name="appbar_selection">Select Images</string>
+    <string name="appbar_menu">More...</string>
+    <string name="menu_copy">Copy</string>
+    <string name="menu_delete">Delete</string>
+    <string name="icon_selected">Selected</string>
+    <string name="appbar_sort">Sort</string>
+    <string name="enum_sortorder_date_desc">Date (new to old)</string>
+    <string name="enum_sortorder_date_asc">Date (old to new)</string>
+    <string name="enum_sortorder_name_desc">Filename (z to a)</string>
+    <string name="enum_sortorder_name_asc">Filename (a to z)</string>
+    <string name="enum_sortorder_random">Random</string>
+    <string name="text_no_image_found">Please open a directory containing image files.</string>
+    <string name="fab_open_directory">Open a directory</string>
+    <string name="snackbar_deleted">"%1$d file(s) deleted. "</string>
+    <string name="snackbar_error">Error: %1$s</string>
+    <string name="snackbar_copied">%1$d file(s) copied.</string>
+    <string name="menu_move">Move</string>
+    <string name="snackbar_moved">%1$d file(s) moved.</string>
+    <string name="appbar_refresh">Refresh</string>
+    <string name="appbar_back">Back</string>
+    <string name="message_first_page">First page</string>
+    <string name="message_last_page">Last page</string>
+    <string name="appbar_rotate">Rotate</string>
+    <string name="appbar_brightness">Brightness</string>
+    <string name="message_reset">Reset</string>
+    <string name="appbar_subdir">Include subdirectories</string>
+    <string name="dialog_title_delete">Delete Confirmation</string>
+    <string name="message_delete_confirmation">%1$d file(s) will be deleted.  This can not be undone. Are you sure?</string>
+</resources>

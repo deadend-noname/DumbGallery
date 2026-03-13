@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DumbGallery</string>
+    <string name="appbar_done">完了</string>
+    <string name="appbar_selection">画像を選択</string>
+    <string name="appbar_menu">メニュー</string>
+    <string name="menu_copy">コピー</string>
+    <string name="menu_delete">削除</string>
+    <string name="icon_selected">選択中</string>
+    <string name="appbar_sort">並べかえ</string>
+    <string name="enum_sortorder_date_desc">更新時刻 (新しい順)</string>
+    <string name="enum_sortorder_date_asc">更新時刻 (古い順)</string>
+    <string name="enum_sortorder_name_desc">ファイル名 (逆順)</string>
+    <string name="enum_sortorder_name_asc">ファイル名</string>
+    <string name="enum_sortorder_random">ランダム</string>
+    <string name="text_no_image_found">画像ファイルがあるディレクトリを開いてください。</string>
+    <string name="fab_open_directory">ディレクトリを開く</string>
+    <string name="snackbar_deleted">%1$d個のファイルを削除しました。</string>
+    <string name="snackbar_error">"エラー：%1$s "</string>
+    <string name="snackbar_copied">%1$d個のファイルをコピーしました。</string>
+    <string name="menu_move">移動</string>
+    <string name="snackbar_moved">%1$d個のファイルを移動しました。</string>
+    <string name="appbar_refresh">再読みこみ</string>
+    <string name="appbar_back">戻る</string>
+    <string name="message_first_page">最初のページ</string>
+    <string name="message_last_page">最後のページ</string>
+    <string name="appbar_rotate">回転</string>
+    <string name="appbar_brightness">明るさ</string>
+    <string name="message_reset">初期値に戻す</string>
+    <string name="appbar_subdir">サブディレクトリを含む</string>
+    <string name="dialog_title_delete">削除の確認</string>
+    <string name="message_delete_confirmation">%1$d個のファイルを削除しようとしています。この操作は取り消せません。\n本当に削除しますか？</string>
+</resources>
